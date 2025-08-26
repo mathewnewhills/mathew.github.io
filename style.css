@@ -1,0 +1,6 @@
+body { font-family: Arial, sans-serif; margin:0; padding:0; }
+header { background: #004080; color: white; text-align: center; padding: 2rem; }
+section { padding: 2rem; }
+.projects { display: flex; flex-wrap: wrap; gap: 1rem; }
+.project { flex: 1 1 300px; text-align: center; }
+.project img { width: 100%; height: auto; border: 1px solid #ccc; }
